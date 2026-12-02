@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# KataGo runtime artifacts — binaries, nets and logs are large
+# and/or machine-specific; download them from the official
+# sources instead of committing them here.
+katago
+katago.exe
+*.bin.gz
+*.txt.gz
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
