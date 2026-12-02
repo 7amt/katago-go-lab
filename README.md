@@ -7,11 +7,6 @@
 </p>
 
 <p align="center">
-  日本語：KataGo（囲碁AI）を自分のPCで動かすための、非公式の入門ラボです。設定例とチェック用スクリプトをまとめました。<br>
-  中文：这是一个非官方的 KataGo 入门实验仓库，整理了在自己电脑上运行围棋 AI KataGo 的配置示例与检查脚本。
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/KataGo-v1.18.x-5B8DEF" alt="KataGo v1.18.x">
   <img src="https://img.shields.io/badge/Python-stdlib%20only-3776AB" alt="Python stdlib only">
   <img src="https://img.shields.io/badge/status-unofficial%20starter%20lab-orange" alt="Unofficial starter lab">
